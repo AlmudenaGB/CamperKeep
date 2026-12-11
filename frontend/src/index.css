@@ -1,5 +1,14 @@
 /* Estilos generales de CamperKeep */
 
+:root {
+  --color-primary: #244B42;
+  --color-secondary: #D6DCC5;
+  --color-background: #F5F2E9;
+  --color-accent: #D97B4A;
+  --color-text: #26352F;
+  --color-white: #FFFFFF;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -7,6 +16,6 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background-color: #f8f9fa;
-  color: #212529;
+  background-color: var(--color-background);
+  color: var(--color-text);
 }

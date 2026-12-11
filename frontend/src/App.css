@@ -1,1 +1,238 @@
-/* Estilos de la aplicación CamperKeep */
+/* ========================================
+  CAMPERKEEP - ESTILOS DE LA APLICACIÓN
+======================================== */
+
+
+/* ========================================
+  1. CABECERA PRINCIPAL
+======================================== */
+
+.header {
+  background-color: var(--color-white);
+  color: var(--color-primary);
+  padding: 20px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 50px;
+  margin: 20px 30px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: calc(100% - 60px);
+  z-index: 10;
+}
+
+/* Título de la cabecera */
+.header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+
+/* ========================================
+  2. LOGOTIPO CAMPERKEEP
+======================================== */
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+/* Color de la palabra Camper */
+.logo span:first-child {
+  color: var(--color-primary);
+}
+
+/* Color de la palabra Keep */
+.logo span:last-child {
+  color: var(--color-accent);
+}
+
+
+/* ========================================
+  3. MENÚ DE NAVEGACIÓN
+======================================== */
+
+.nav-principal {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+/* Estilo de los enlaces del menú */
+.nav-principal a {
+  color: var(--color-text);
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Enlace activo del menú */
+.nav-principal a:first-child {
+  color: var(--color-primary);
+  font-weight: 700;
+  border-bottom: 3px solid var(--color-primary);
+  padding-bottom: 6px;
+}
+
+
+/* ========================================
+  4. CONTENIDO PRINCIPAL
+======================================== */
+
+main {
+  padding: 0px;
+}
+
+/* Título de bienvenida */
+main h2 {
+  font-size: 42px;
+  color: var(--color-primary);
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+/* Eslogan de CamperKeep */
+main h3 {
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--color-primary);
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+/* ========================================
+  5. BOTONES DE ACCESO
+======================================== */
+
+/* Contenedor de los botones */
+.header-acciones {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Estilo común de los botones */
+.header-acciones button {
+  padding: 12px 20px;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Botón Iniciar sesión */
+.btn-login {
+  background-color: var(--color-white);
+  color: var(--color-primary);
+  border: 2px solid var(--color-primary);
+}
+
+/* Botón Registrarse */
+.btn-registro {
+  background-color: var(--color-accent);
+  color: var(--color-white);
+  border: 2px solid var(--color-accent);
+}
+
+/* ========================================
+  6. SECCIÓN PRINCIPAL - HERO
+======================================== */
+
+/* Imagen de fondo de los Dolomitas */
+.hero {
+  background-image: url('/images/dolomitas-autocaravana.jpg');
+  background-size: cover;
+  background-position: center 55%;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+/* Contenido situado sobre la fotografía */
+.hero-contenido {
+  display: flow-root;
+  text-align: center;
+  padding: 180px 20px 0;
+}
+
+/* Título principal de la portada */
+.hero-contenido h1 {
+  color: var(--color-white);
+  font-size: 64px;
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1.1;
+  max-width: 750px;
+  margin: 0 auto 25px;
+}
+
+/* Segunda línea del título principal */
+.hero-contenido h1 span {
+  display: block;
+}
+
+/* Texto descriptivo de la portada */
+.hero-contenido p {
+  color: var(--color-white);
+  font-size: 22px;
+  line-height: 1.5;
+  margin: 0 0 5px;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
+}
+
+/* Eslogan destacado de CamperKeep */
+.hero-contenido .hero-eslogan {
+  font-size: 25px;
+  font-weight: 700;
+  color: var(--color-white);
+}
+
+/* Barra inferior de funcionalidades */
+.hero-funcionalidades {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 0;
+  width: 70%;
+  max-width: 900px;
+  padding: 22px 30px;
+  background-color: var(--color-white);
+  border-radius: 50px;
+  color: var(--color-text);
+  font-size: 17px;
+  font-weight: 600;
+}
+
+/* Separadores entre las funcionalidades */
+.hero-funcionalidades > div:not(:last-child) {
+  border-right: 1px solid var(--color-secondary);
+}
+
+/* Distribución uniforme de cada funcionalidad */
+.hero-funcionalidades > div {
+  flex: 1;
+}
+
+/* Alineación de los iconos y textos de cada funcionalidad */
+.hero-funcionalidades > div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  white-space: nowrap;
+}
+
+/* Color y tamaño de los iconos */
+.hero-funcionalidades svg {
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
